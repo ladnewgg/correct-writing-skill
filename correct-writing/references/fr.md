@@ -90,6 +90,7 @@ Les listes ci-dessous sont des alertes, pas des interdictions. « Notamment »
 ## 6. Registre
 
 - Garder le tu ou le vous de l'utilisateur. Dans le doute, vous pour un texte professionnel, et le même pronom que lui dans la conversation.
+- **Interface, site ou application :** ne pas tutoyer le lecteur. Écrire au vous (« Créez votre premier deck ») ou sans pronom (« Créer un deck », « Les decks sont privés »), y compris dans le slogan et la description du site. Tutoyer seulement si l'utilisateur le demande. Une phrase que le lecteur est censé dire lui-même, comme un exemple de demande à une IA, garde son propre ton.
 - **Conversation :** « on » est naturel, comme les phrases courtes et « ça ». Ne pas supprimer les « ne » de négation à l'écrit, sauf si l'utilisateur le fait et veut ce ton.
 - **Mail professionnel :** « Bonjour Claire, », la demande dès le début, puis « Bonne journée » ou « Cordialement ». Éviter « Je me permets de vous contacter afin de » quand « Je vous écris pour » suffit.
 - **Rapport :** des verbes simples et des chiffres. Éviter ledit, susmentionné et « en l'occurrence », sauf dans un texte juridique.
